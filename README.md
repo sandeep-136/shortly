@@ -4,6 +4,8 @@ A URL shortener with click analytics. Create short links (random code or custom 
 
 **Live demo:** https://shortly-9jm7.onrender.com
 
+![Shortly on mobile](docs/mobile-home.png) ![Link stats on mobile](docs/mobile-stats.png)
+
 ## Features
 - Random 6-character codes or custom aliases (3-32 chars, reserved words blocked, conflicts return 409)
 - URL validation: http/https only, max 2048 chars, no localhost/private/link-local IPs, no links back to the service itself
