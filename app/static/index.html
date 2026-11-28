@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shortly - URL shortener with click analytics</title>
+<link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header class="hero"><h1>Shortly</h1>
+<p class="muted">Short links with click analytics</p>
+<form id="form" class="form">
+<input id="url" type="url" placeholder="Paste a long URL (https://...)" required aria-label="Long URL">
+<input id="alias" type="text" placeholder="Custom alias (optional)" maxlength="32" aria-label="Custom alias">
+<button type="submit">Shorten</button></form>
+<p id="msg" class="msg" role="status"></p></header>
+<main>
+<section class="card"><h2>Your links</h2><div id="links"><p class="muted">No links yet.</p></div></section>
+<section class="card hidden" id="stats-card"><h2 id="stats-title">Stats</h2>
+<p class="muted small" id="stats-url"></p>
+<div class="chips" id="stats-chips"></div>
+<h3>Last 14 days</h3><div id="chart"></div>
+<div class="two"><div><h3>Devices</h3><div id="devices"></div></div><div><h3>Referrers</h3><div id="refs"></div></div></div>
+</section></main>
+<footer><p class="muted small">Links are listed per browser. The free host has temporary storage, so links can reset when the service redeploys or restarts. Only http/https URLs; private addresses are blocked. A project by Sandeep Sagar.</p></footer>
+<script src="/static/app.js"></script></body></html>
