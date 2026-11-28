@@ -2,7 +2,7 @@
 
 A URL shortener with click analytics. Create short links (random code or custom alias), share them, and see per-link stats: total clicks, last 14 days, device types and referrer hosts.
 
-**Live demo:** LIVE_URL
+**Live demo:** https://shortly-9jm7.onrender.com
 
 ## Features
 - Random 6-character codes or custom aliases (3-32 chars, reserved words blocked, conflicts return 409)
